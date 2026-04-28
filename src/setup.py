@@ -22,7 +22,7 @@ setuptools.setup(
     ),
     install_requires=[
         'z-quantum-core',
-        'pytest==5.3.5',
+        'pytest==9.0.3',
         'zoopt==0.4.0'
     ]
 )
